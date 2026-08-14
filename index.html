@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade 2 Singing Competition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: #e0f2fe; /* Sky blue */
+        }
+        h1, h2 {
+            font-family: 'Fredoka One', cursive;
+        }
+        .bounce-hover:hover {
+            transform: translateY(-5px);
+            transition: transform 0.2s ease-in-out;
+        }
+    </style>
+</head>
+<body class="text-gray-800 pb-12">
+
+    <!-- Header Section -->
+    <header class="bg-yellow-400 text-center py-10 shadow-md rounded-b-3xl mx-auto max-w-4xl">
+        <h1 class="text-4xl md:text-5xl text-blue-900 mb-2">Grade 2 Singing Competition</h1>
+        <h2 class="text-2xl md:text-3xl text-blue-800">二年級歌唱比賽</h2>
+        <div class="mt-6 inline-block bg-white rounded-full px-6 py-2 shadow-sm">
+            <span class="text-xl font-bold text-yellow-600">🎵 Best Day of My Life 🎵</span>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-4xl mx-auto px-4 mt-8 space-y-8">
+
+        <!-- Announcement Card -->
+        <section class="bg-white rounded-2xl shadow-lg p-6 md:p-8 border-t-4 border-yellow-400">
+            <p class="text-lg mb-4">
+                All homerooms will be practicing the song during Study Hall and EC in August. It would be helpful if the students can also practice at home when they have time. The preliminary round for the competition is <strong>Thursday, August 27th</strong>.
+            </p>
+            <p class="text-lg text-gray-600">
+                八月份所有的班級都將在自習課和 EC 時間練習這首歌。如果學生有空時也能在家練習，將會有很大的幫助。初賽將於 <strong>8 月 27 日（星期四）</strong> 舉行。
+            </p>
+        </section>
+
+        <!-- Video Practice Zone -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <!-- Karaoke Video -->
+            <div class="bg-white p-4 rounded-2xl shadow-lg">
+                <h3 class="text-xl font-bold text-center text-blue-900 mb-4">Karaoke Practice (卡拉OK練習)</h3>
+                <div class="relative w-full aspect-video rounded-xl overflow-hidden shadow-inner">
+                    <iframe 
+                        class="absolute top-0 left-0 w-full h-full" 
+                        src="https://www.youtube-nocookie.com/embed/len7eibsxmw?rel=0&modestbranding=1" 
+                        title="Karaoke Video" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- Dance Video -->
+            <div class="bg-white p-4 rounded-2xl shadow-lg">
+                <h3 class="text-xl font-bold text-center text-blue-900 mb-4">Dance Steps (舞蹈動作)</h3>
+                <div class="relative w-full aspect-video rounded-xl overflow-hidden shadow-inner">
+                    <iframe 
+                        class="absolute top-0 left-0 w-full h-full" 
+                        src="https://www.youtube-nocookie.com/embed/sNog54ovi8Q?rel=0&modestbranding=1" 
+                        title="Dance Video" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Lyrics Zone -->
+        <section class="bg-white rounded-2xl shadow-lg p-6 md:p-8 flex flex-col items-center border-t-4 border-blue-400">
+            <h3 class="text-2xl font-bold text-blue-900 mb-6 text-center">Song Lyrics (歌詞)</h3>
+            
+            <!-- Download Button -->
+            <a href="G2 The best day of my life lyrics.pdf" download class="bounce-hover bg-yellow-400 text-blue-900 text-xl font-bold py-4 px-8 rounded-full shadow-md mb-8 inline-block text-center w-full md:w-auto">
+                ⬇️ Download Lyrics (下載歌詞)
+            </a>
+
+            <!-- Embedded PDF Viewer -->
+            <div class="w-full bg-gray-100 rounded-xl overflow-hidden border-2 border-gray-200" style="height: 60vh;">
+                <!-- Fallback link in case the browser doesn't support iframe PDF viewing -->
+                <object data="G2 The best day of my life lyrics.pdf" type="application/pdf" width="100%" height="100%">
+                    <p class="p-8 text-center text-gray-500">
+                        Your browser doesn't support embedded PDFs. 
+                        <br>
+                        <a href="G2 The best day of my life lyrics.pdf" class="text-blue-500 underline">Click here to view the lyrics</a>.
+                    </p>
+                </object>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
